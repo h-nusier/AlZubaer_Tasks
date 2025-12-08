@@ -17,9 +17,9 @@ class _SplashScreenState extends State<SplashScreen> {
   void initState() {
     super.initState();
 
-    // Timer( Duration(seconds: 4), () {
-    //   Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=> LoginScreen()));
-    // });
+    Timer( Duration(seconds: 4), () {
+      Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=> LoginScreen()));
+    });
   }
 
   @override
